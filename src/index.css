@@ -4,20 +4,52 @@
 
 /* --- CSS Custom Properties --- */
 :root {
-  /* Colors */
+  /* Light Theme Colors (Pink/Purple) */
+  --color-bg: #f8fafc;
+  --color-bg-elevated: #ffffff;
+  --color-bg-card: #ffffff;
+  --color-bg-card-hover: #f1f5f9;
+  --color-surface: #e2e8f0;
+
+  --color-primary: #d946ef;
+  --color-primary-light: #e879f9;
+  --color-primary-dark: #c026d3;
+  --color-primary-glow: rgba(217, 70, 239, 0.25);
+
+  --color-accent: #8b5cf6;
+  --color-accent-light: #a78bfa;
+
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+
+  --color-text: #0f172a;
+  --color-text-secondary: #334155;
+  --color-text-muted: #64748b;
+  --color-text-inverse: #f8fafc;
+
+  --color-border: rgba(15, 23, 42, 0.08);
+  --color-border-hover: rgba(15, 23, 42, 0.15);
+
+  --color-nav-bg: rgba(255, 255, 255, 0.85);
+  --color-hero-heading-start: var(--color-text);
+}
+
+:root[data-theme="dark"] {
+  /* Dark Theme Colors (Pink/Purple) */
   --color-bg: #0a0e1a;
   --color-bg-elevated: #111827;
   --color-bg-card: #1a2035;
   --color-bg-card-hover: #1f2847;
   --color-surface: #252d44;
 
-  --color-primary: #6366f1;
-  --color-primary-light: #818cf8;
-  --color-primary-dark: #4f46e5;
-  --color-primary-glow: rgba(99, 102, 241, 0.25);
+  --color-primary: #d946ef;
+  --color-primary-light: #e879f9;
+  --color-primary-dark: #c026d3;
+  --color-primary-glow: rgba(217, 70, 239, 0.25);
 
-  --color-accent: #06b6d4;
-  --color-accent-light: #22d3ee;
+  --color-accent: #8b5cf6;
+  --color-accent-light: #a78bfa;
 
   --color-success: #10b981;
   --color-warning: #f59e0b;
@@ -31,6 +63,11 @@
   --color-border: rgba(148, 163, 184, 0.12);
   --color-border-hover: rgba(148, 163, 184, 0.25);
 
+  --color-nav-bg: rgba(10, 14, 26, 0.8);
+  --color-hero-heading-start: #fff;
+}
+
+:root {
   /* Typography */
   --font-sans: 'Inter', 'Noto Sans TC', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, monospace;
@@ -256,7 +293,7 @@ button {
   right: 0;
   height: var(--navbar-height);
   z-index: 1000;
-  background: rgba(10, 14, 26, 0.8);
+  background: var(--color-nav-bg);
   backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--color-border);
 }
@@ -432,7 +469,7 @@ button {
   font-weight: 800;
   line-height: 1.15;
   margin-bottom: var(--space-6);
-  background: linear-gradient(135deg, #fff 0%, var(--color-primary-light) 50%, var(--color-accent-light) 100%);
+  background: linear-gradient(135deg, var(--color-hero-heading-start) 0%, var(--color-primary-light) 50%, var(--color-accent-light) 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
